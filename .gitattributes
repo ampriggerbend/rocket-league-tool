@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+# g2xn-fcad
