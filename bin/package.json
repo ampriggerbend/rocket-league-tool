@@ -1,0 +1,10 @@
+{
+  "name": "rocket-league-tool",
+  "version": "0.5.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node state.js"
+  },
+  "rev": "ay7w-06a8"
+}
